@@ -1,4 +1,4 @@
-Welcome to the SWE4012-Machinelearning Course material by Dr. G. Bharadwaja Kumar
+
 
 Books for Machine Learning Course
 
