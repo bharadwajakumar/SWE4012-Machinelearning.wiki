@@ -7,3 +7,22 @@
 
 [Machine_Learning_Tom_Mitchell_compressed.pdf](https://github.com/bharadwajakumar/SWE4012-Machinelearning/files/9156389/Machine_Learning_Tom_Mitchell_compressed.pdf)
 
+
+**Important web links for materials and solved problems**
+
+Data Preprocessing
+
+Outlier detection using z-score
+
+https://www.geeksforgeeks.org/z-score-for-outlier-detection-python/
+
+Maximum likelihood estimation
+
+https://online.stat.psu.edu/stat415/lesson/1/1.2
+
+Feature Selection
+
+https://machinelearningmastery.com/feature-selection-with-real-and-categorical-data/
+
+
+
