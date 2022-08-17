@@ -12,6 +12,12 @@
 
 Data Preprocessing
 
+Imputation of Missing Values
+
+https://www.section.io/engineering-education/missing-values-in-time-series/
+
+https://www.naukri.com/learning/articles/handling-missing-data-mean-median-mode/
+
 Outlier detection using z-score
 
 https://www.geeksforgeeks.org/z-score-for-outlier-detection-python/
