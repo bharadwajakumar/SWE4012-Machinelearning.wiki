@@ -24,5 +24,15 @@ Feature Selection
 
 https://machinelearningmastery.com/feature-selection-with-real-and-categorical-data/
 
+Regression
 
+[simple-linear-1.pdf](https://github.com/bharadwajakumar/SWE4012-Machinelearning/files/9356031/simple-linear-1.pdf)
+
+[simple-linear-2.pdf](https://github.com/bharadwajakumar/SWE4012-Machinelearning/files/9356032/simple-linear-2.pdf)
+
+[regression-3.pdf](https://github.com/bharadwajakumar/SWE4012-Machinelearning/files/9356038/regression-3.pdf)
+
+https://towardsdatascience.com/lasso-and-ridge-regression-an-intuitive-comparison-3ee415487d18
+
+https://www.pluralsight.com/guides/linear-lasso-ridge-regression-scikit-learn
 
