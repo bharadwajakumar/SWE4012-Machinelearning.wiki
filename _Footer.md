@@ -63,4 +63,5 @@ https://www.listendata.com/2017/12/k-nearest-neighbor-step-by-step-tutorial.html
 
 https://www.upgrad.com/blog/bayesian-network-example/
 
+[svmtutorial.pdf](https://github.com/bharadwajakumar/SWE4012-Machinelearning/files/9712380/svmtutorial.pdf)
 
