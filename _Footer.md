@@ -56,4 +56,11 @@ https://www.listendata.com/2017/12/k-nearest-neighbor-step-by-step-tutorial.html
 [SVM.example.pdf](https://github.com/bharadwajakumar/SWE4012-Machinelearning/files/9712311/SVM.example.pdf)
 
 
+[text_classification.pdf](https://github.com/bharadwajakumar/SWE4012-Machinelearning/files/9712367/text_classification.pdf)
+
+[naive_bayes_keller_2.pdf](https://github.com/bharadwajakumar/SWE4012-Machinelearning/files/9712366/naive_bayes_keller_2.pdf)
+
+
+https://www.upgrad.com/blog/bayesian-network-example/
+
 
