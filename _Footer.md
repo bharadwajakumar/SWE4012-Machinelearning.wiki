@@ -8,6 +8,9 @@
 [Machine_Learning_Tom_Mitchell_compressed.pdf](https://github.com/bharadwajakumar/SWE4012-Machinelearning/files/9156389/Machine_Learning_Tom_Mitchell_compressed.pdf)
 
 
+[Neuralnets_soft-computing-ebook.pdf](https://github.com/bharadwajakumar/SWE4012-Machinelearning/files/9712271/Neuralnets_soft-computing-ebook.pdf)
+
+
 **Important web links for materials and solved problems**
 
 Data Preprocessing
@@ -45,4 +48,12 @@ Regression
 https://towardsdatascience.com/lasso-and-ridge-regression-an-intuitive-comparison-3ee415487d18
 
 https://www.pluralsight.com/guides/linear-lasso-ridge-regression-scikit-learn
+
+Classification
+
+https://www.listendata.com/2017/12/k-nearest-neighbor-step-by-step-tutorial.html
+
+[SVM.example.pdf](https://github.com/bharadwajakumar/SWE4012-Machinelearning/files/9712311/SVM.example.pdf)
+
+
 
