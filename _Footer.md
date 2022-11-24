@@ -65,3 +65,23 @@ https://www.upgrad.com/blog/bayesian-network-example/
 
 [svmtutorial.pdf](https://github.com/bharadwajakumar/SWE4012-Machinelearning/files/9712380/svmtutorial.pdf)
 
+
+CLustering
+
+[Exercises695Clus-solution.pdf](https://github.com/bharadwajakumar/SWE4012-Machinelearning/files/10082141/Exercises695Clus-solution.pdf)
+
+
+HMM
+
+
+[GMM Models.pdf](https://github.com/bharadwajakumar/SWE4012-Machinelearning/files/10082144/GMM.Models.pdf)
+
+[HMM Model.pdf](https://github.com/bharadwajakumar/SWE4012-Machinelearning/files/10082145/HMM.Model.pdf)
+
+
+[Neural Networks-1.pdf](https://github.com/bharadwajakumar/SWE4012-Machinelearning/files/10082147/Neural.Networks-1.pdf)
+
+[SVM.example.pdf](https://github.com/bharadwajakumar/SWE4012-Machinelearning/files/10082150/SVM.example.pdf)
+
+
+https://en.wikipedia.org/wiki/Evaluation_measures_(information_retrieval)
